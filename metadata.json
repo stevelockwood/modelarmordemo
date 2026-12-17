@@ -1,0 +1,6 @@
+{
+  "name": "Model Armor Demo",
+  "description": "A demo application showing how to use Google Cloud Model Armor to sanitize LLM prompts and responses against injection and PII leakage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
